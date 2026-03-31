@@ -1,0 +1,219 @@
+/* === Get in Touch CSS Start === */
+.get__touch_section {
+    width: 100%;
+    position: relative;
+    padding-top: min(max(46px, 4.792vw), 5.75rem);
+    padding-bottom: min(max(64px, 6.719vw), 8.0625rem);
+}
+
+/* Left Form */
+.get-touch-form-gradient {
+    background: linear-gradient(158deg, rgba(255, 255, 255, 1)
+    0%, rgb(146 144 144) 12%, rgb(100 97 97) 54%, rgb(140 140 140) 65%,
+    rgba(255, 255, 255, 1) 100%);
+    background-blend-mode: normal;
+    max-width: min(max(21.875rem, 39.6875vw), 47.625rem);
+    width: 100%;
+    padding: 4px;
+    box-shadow: 0 0.52083vw 1.04167vw 0 rgba(0, 37, 65, 0.10);
+    border-radius: 0.521vw;
+    overflow: hidden;
+}
+
+.get__touch_section .get_touch_contact_form {
+    width: 100%;
+    background: rgba(10, 26, 42, 0.90);
+    backdrop-filter: blur(12px);
+    padding: min(max(1.5625rem, 2.60417vw), 3.125rem) min(max(1.875rem, 3.75vw), 4.5rem);
+    border-radius: 0.521vw;
+}
+
+.get__touch_section .get_touch_contact_form .form_inr .fs-24 {
+    color: rgba(255, 255, 255, 0.80);
+    font-weight: 600;
+    letter-spacing: 0.96px;
+}
+
+.get__touch_section .get_touch_contact_form .form_inr form {
+    margin-top: min(max(0.9375rem, 1.563vw), 1.875rem);
+}
+
+.get__touch_section .get_touch_contact_form .form_inr form .btn-group {
+    margin-top: min(max(18px, 1.875vw), 2.25rem);
+}
+
+.get_touch_input_main {
+    position: relative;
+    width: 100%;
+    margin-bottom: min(max(10px, 0.833vw), 1rem);
+    display: inline-flex;
+}
+
+.get_touch_input_main input,
+.get_touch_input_main select,
+.get_touch_input_main textarea {
+    width: 100%;
+    height: min(max(40px, 2.604vw), 50px);
+    outline: none;
+    border: none;
+    border: 1px solid #7B7C80;
+    box-shadow: none;
+    padding: min(max(10px, 0.625vw), 12px) min(max(14px, 1.771vw), 34px);
+    background: #ffffff;
+    border-radius: 4.167vw;
+    color: var(--theme-normal-black);
+}
+
+.get_touch_input_main select {
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="18" height="10" viewBox="0 0 18 10" fill="none"><path d="M0.399492 0.412776C-0.133163 0.956417 -0.133163 1.83792 0.399492 2.38154L7.07277 9.18545C8.13822 10.2719 9.86482 10.2714 10.9299 9.18461L17.6005 2.37653C18.1332 1.8329 18.1332 0.951407 17.6005 0.407752C17.0678 -0.135917 16.2041 -0.135917 15.6714 0.407752L9.96207 6.23469C9.42942 6.77845 8.56571 6.77845 8.03305 6.23469L2.32851 0.412776C1.79586 -0.130893 0.932285 -0.130893 0.399492 0.412776Z" fill="%23333332"/></svg>');
+    background-position: right 20px center;
+    background-repeat: no-repeat;
+    background-size: 0.9375vw 0.9375vw;
+    appearance: none;
+    -webkit-appearance: none;
+    position: relative;
+}
+
+.get_touch_input_main textarea {
+    border-radius: 1.042vw;
+    min-height: min(max(74px, 7.708vw), 9.25rem);
+}
+
+.get_touch_input_main .file_upload_main {
+    position: relative;
+}
+
+.get_touch_input_main .file_upload_main .file_input {
+    position: absolute;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+.get_touch_input_main .file_upload_main .file_label {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    padding: 0 15px;
+    border: 1px solid #7B7C80;
+    box-shadow: none;
+    padding: min(max(10px, 0.625vw), 12px) min(max(14px, 1.771vw), 34px);
+    background: #ffffff;
+    border-radius: 4.167vw;
+    color: var(--theme-normal-black);
+}
+
+.get_touch_input_main .file_upload_main .file_placeholder {
+    color: #999;
+}
+
+/* Right Content */
+.get_touch_right_cnt {
+    width: 100%;
+    max-width: min(max(295px, 30.781vw), 36.9375rem);
+    padding-left: min(max(25px, 2.604vw), 3.125rem);
+    margin-top: min(max(22px, 2.813vw), 3.375rem);
+}
+
+.get__touch_section .get_touch_list {
+    padding-top: min(max(16px, 1.719vw), 2.0625rem);
+}
+
+.get__touch_section .get_touch_contact_cnt {
+    display: flex;
+    align-items: center;
+    column-gap: min(max(10px, 0.833vw), 1rem);
+    width: 100%;
+    padding-top: min(max(15px, 1.615vw), 1.9375rem);
+}
+
+.get__touch_section .get_touch_contact_cnt:first-child {
+    padding-top: 0;
+}
+
+.get__touch_section .get_touch_list_left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #FF9300;
+    padding: 0.625vw;
+    border-radius: 100%;
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    -ms-border-radius: 100%;
+    -o-border-radius: 100%;
+    width: 48px;
+    height: 48px;
+}
+
+.get_touch_list .get_touch_list_right .content__wrap p a,
+.get_touch_list .get_touch_list_right .content__wrap p {
+    color: rgba(255, 255, 255, 0.80);
+    padding-top: 8px;
+}
+
+/* Social */
+.get_touch_social {
+    column-gap: min(max(10px, 0.625vw), 0.75rem);
+}
+
+.get_touch_social ul {
+    column-gap: min(max(10px, 0.938vw), 1.125rem);
+}
+
+.solid-line-seprator {
+    width: 100%;
+    height: 1px;
+    border-top: 1px solid rgba(255, 255, 255, 0.80);
+    margin-top: min(max(40px, 4.167vw), 5rem);
+    margin-bottom: min(max(18px, 0.938vw), 1.125rem);
+}
+
+.gent__touch_bg_gradient {
+    border-radius: 1387px;
+    background: #205F80;
+    filter: blur(250px);
+    width: 1387px;
+    height: 1387px;
+    position: absolute;
+    top: -15%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+}
+
+/* Responsive */
+@media screen and (max-width: 1199px) {
+    .get-touch-form-gradient {
+        max-width: 100%;
+    }
+
+    .get_touch_right_cnt {
+        max-width: min(max(295px, 38.781vw), 36.9375rem);
+        padding-left: min(max(25px, 3.604vw), 3.125rem);
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .get_touch_right_cnt {
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .get_touch_right_cnt {
+        margin-top: 40px;
+        padding-left: 0;
+    }
+
+    .get__touch_section .get_touch_list {
+        padding-top: 25px;
+    }
+
+    .get__touch_section .get_touch_contact_cnt {
+        padding-top: 25px;
+    }
+}
+/* === Get in Touch CSS End === */

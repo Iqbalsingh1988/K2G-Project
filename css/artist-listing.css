@@ -1,0 +1,274 @@
+/* === Spotlighting Artist CSS Start === */
+.spotlighting__artist_sec .artist_item-save-box {
+    position: absolute;
+    top: min(max(10px, 1.042vw), 1.25rem);
+    right: min(max(10px, 1.042vw), 1.25rem);
+    width: min(max(30px, 2.083vw), 2.5rem);
+    height: min(max(30px, 2.083vw), 2.5rem);
+    border-radius: 2.135vw;
+    background: rgba(0, 0, 0, 0.50);
+    backdrop-filter: blur(3px);
+    opacity: 0;
+}
+
+.artist__section .artist__wrapper .single__item.active .artist_item-save-box {
+    opacity: 1;
+}
+
+.spotlighting__artist_sec .artist_item-save-icon a svg {
+    width: min(max(10px, 0.729vw), 0.875rem);
+    height: min(max(14px, 0.938vw), 1.125rem);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.spotlighting__artist_sec .artist_item-save-icon img {
+    width: 100%;
+}
+
+/* Responsive */
+@media screen and (max-width: 1199px) {
+    .spotlighting__artist_sec .artist_item-save-box {
+        width: min(max(30px, 3.083vw), 2.5rem);
+        height: min(max(30px, 3.083vw), 2.5rem);
+        border-radius: 4.135vw;
+    }
+}
+
+@media screen and (max-width: 767px) {
+
+}
+/* === Spotlighting Artist CSS End === */
+
+
+/* === Artist Listing CSS Start === */
+.artist_listing_wrapper {
+    flex-wrap: wrap;
+    column-gap: 11px;
+    row-gap: min(max(20px, 1.563vw), 1.875rem);
+}
+
+.artist_listing_wrapper .item__wrap {
+    width: calc((100% - 33px) / 4);
+    max-width: 100%;
+    border-radius: 1.042vw;
+    overflow: hidden;
+    position: relative;
+}
+.artist_listing_wrapper .item__wrap::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    border-radius: 1.042vw;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.00) 47.01%, rgba(0, 0, 0, 0.60) 100%);
+    z-index: 0;
+}
+
+.artist_listing_wrapper .single__item {
+    position: relative;
+    text-align: center;
+    z-index: 1;
+}
+
+.artist_listing_wrapper .single__item .img__wrap {
+    width: 100%;
+    position: relative;
+}
+
+.artist_listing_wrapper .single__item .img__wrap img {
+    width: 100%;
+}
+
+.artist_listing_wrapper .single__item .img__wrap::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 1.042vw;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.00) 47.01%, rgba(0, 0, 0, 0.60) 100%);
+}
+
+.artist_listing_cnt {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    transform: translateY(40%);
+    width: 100%;
+    max-width: 261px;
+    margin: 0 auto;
+    transition: all 0.4s ease;
+}
+
+.artist_listing_passion {
+    width: 100%;
+    max-width: min(max(210px, 13.542vw), 16.25rem);
+    margin: 0 auto;
+    padding: 10px 0;
+    transition: all 0.4s ease;
+}
+
+.artist_hover_cnt_txt {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+    visibility: visible;
+}
+
+.artist_listing_wrapper .item__wrap:hover .artist_listing_cnt {
+    /* bottom: min(max(-35px, -3.646vw), -4.375rem); */
+    transform: translateY(-10px);
+}
+
+.artist_listing_wrapper .item__wrap:hover .artist_hover_cnt_txt {
+    opacity: 1;
+    transform: translateY(0);
+    transform: translateY(-12px);
+    display: block;
+}
+.artist_listing_wrapper .item__wrap:hover .artist_sub_heading_cnt  {
+    display: none;
+}
+.artist__listing_section .artist_listing-save-box {
+    position: absolute;
+    top: min(max(10px, 1.042vw), 1.25rem);
+    right: min(max(10px, 1.042vw), 1.25rem);
+    width: min(max(30px, 2.083vw), 2.5rem);
+    height: min(max(30px, 2.083vw), 2.5rem);
+    border-radius: 2.135vw;
+    background: rgba(0, 0, 0, 0.50);
+    backdrop-filter: blur(3px);
+    z-index: 1;
+}
+
+.artist__listing_section .artist_listing-save-icon a svg {
+    width: min(max(10px, 0.729vw), 0.875rem);
+    height: min(max(14px, 0.938vw), 1.125rem);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.artist_listing_head_left {
+    gap: min(max(12px, 1.198vw), 1.4375rem);
+}
+
+.artist_listing_head_left select {
+    position: relative;
+    padding: min(max(12px, 0.729vw), 0.875rem) min(max(52px, 5.365vw), 6.4375rem) min(max(10px, 0.729vw), 0.875rem) min(max(12px, 1.042vw), 1.25rem);
+    background: #FFF;
+    border-radius: 4.167vw;
+    border: 1px solid rgba(175, 175, 175, 0.60);
+    box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.08);
+    outline: none;
+    appearance: none;
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="15" height="9" viewBox="0 0 15 9" fill="none"><path d="M0.327782 0.333566C-0.111526 0.772884 -0.111526 1.48522 0.327782 1.92453L5.83155 7.42279C6.71027 8.30073 8.13428 8.30039 9.01267 7.42211L14.5143 1.92048C14.9536 1.48118 14.9536 0.768835 14.5143 0.329505C14.0749 -0.109835 13.3626 -0.109835 12.9233 0.329505L8.21449 5.03827C7.77518 5.47769 7.06284 5.47769 6.62354 5.03827L1.91874 0.333566C1.47943 -0.105775 0.767201 -0.105775 0.327782 0.333566Z" fill="%23333332"/></svg>');
+    background-repeat: no-repeat;
+    background-size: 14px;
+    background-position: 90%;
+}
+
+.artist_listing_head_right {
+    position: relative;
+}
+.artist_listing_head_right .search_box {
+    width: min(max(204px, 21.25vw), 25.5rem);
+    border-radius: 4.167vw;
+    background: #FFF;
+    box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.08);
+    padding: min(max(10px, 0.625vw), 0.75rem) min(max(12px, 1.042vw), 1.25rem) min(max(10px, 0.625vw), 0.75rem) min(max(18px, 1.823vw), 2.1875rem);
+}
+.artist_listing_head_right input {
+    font-size: 18px;
+    font-weight: 400;
+    outline: none;
+    border: none;
+    width: 95%;
+}
+
+.artist_listing_head_right span {
+    position: absolute;
+    top: min(max(12px, 0.781vw), 0.9375rem);
+    right: min(max(13px, 0.833vw), 1rem);
+}
+
+/* Background Color */
+.artist_listing_bg {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: min(max(694px, 72.24vw), 86.6875rem);
+    height: 100%;
+    border-radius: 72.24vw;
+    background: #205F80;
+    filter: blur(250px);
+    z-index: -1;
+}
+
+/* Responsive */
+@media screen and (max-width: 1199px) {
+    .artist__listing_section .artist_listing-save-box {
+        width: min(max(30px, 3.083vw), 2.5rem);
+        height: min(max(30px, 3.083vw), 2.5rem);
+        border-radius: 4.135vw;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .artist_listing_wrapper .item__wrap {
+        width: calc((100% - 22px) / 3);
+        border-radius: 2.042vw;
+    }
+
+    .artist_listing_wrapper .single__item .img__wrap::before {
+        border-radius: 2.042vw;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .artist__listing_section {
+        padding-top: 25px;
+    }
+
+    .artist_listing_wrapper {
+        padding-top: 30px;
+    }
+
+    .artist_listing_wrapper .item__wrap {
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    .artist_listing_wrapper .single__item .img__wrap::before {
+        border-radius: 20px;
+    }
+
+    .artist_listing_head {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .artist_listing_head_left select {
+        border-radius: 6.167vw;
+
+    }
+
+    .artist_listing_head_right .search_box {
+        width: 100%;
+        border-radius: 6.167vw;
+    }
+}
+/* === Artist Listing CSS Start === */

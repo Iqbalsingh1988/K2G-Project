@@ -1,0 +1,577 @@
+/* === Banner CSS Start ===  */
+.artist__detail_banner {
+    min-height: min(max(210px, 21.875vw), 26.25rem);
+}
+/* === Banner CSS End ===  */
+
+
+/* === Artist Detail CSS Start === */
+/* Left */
+.artist_detail_img {
+    width: 100%;
+    border-radius: 1.042vw;
+    overflow: hidden;
+}
+
+.artist_detail_img img {
+    width: 100%;
+}
+
+.artist_detail_left {
+    width: 100%;
+    max-width: min(max(166px, 17.292vw), 20.75rem);
+    margin-top: -46%;
+}
+
+.artist_detail_left ul {
+    gap: min(max(10px, 0.729vw), 0.875rem);
+    padding-left: 0;
+    margin: 0;
+}
+
+.artist_detail_left ul li {
+    list-style-type: none;
+    width: min(max(22px, 2.344vw), 2.8125rem);
+    height: min(max(22px, 2.344vw), 2.8125rem);
+    border-radius: 100%;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: min(max(10px, 0.75rem), 0.75rem) min(max(12px, 0.833vw), 1rem);
+}
+.artist_detail_left ul li svg {
+    width: min(max(10px, 0.573vw), 0.6875rem);
+    height: min(max(15px, 1.042vw), 1.25rem);
+}
+@media (max-width: 1199px) {
+    .artist_detail_left {
+        max-width: 90%;
+    }
+    .artist_detail_left ul li {
+        padding: 8px;
+        width: 26px;
+        height: 26px;
+    }
+    .artist_details_awards_list .artist_details_awards_col .fs-24::before {
+        width: 5px;
+        height: 5px;
+        left: -10px;
+    }
+}
+@media (max-width: 991px) {
+.artist_detail_left {
+    max-width: 100%;
+    margin-top: 30px;
+}}
+@media (max-width: 767px) {
+.artist_detail_left .fs-44 {
+    font-size: 20px;
+}
+.artist__detail_section  {
+    padding-bottom: 30px;
+}
+}
+/* Right tabbing */
+.artist_details_right_common_inner {
+    padding-left: min(max(15px, 1.563vw), 1.875rem);
+}
+
+.artist_detail_tabbing_row {
+    width: 100%;
+}
+
+.artist_detail_tabbing_row ul { 
+    background: rgba(10, 26, 42, 0.60);
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0.521vw;
+    padding: 0px min(max(10px, 1.042vw), 1.25rem);
+}
+
+.artist_detail_tabbing_row ul li.active a {
+    color: var(--theme-light-green);
+    font-weight: 600;
+}
+
+.artist_detail_tabbing_row ul li.active {
+    border-bottom: 4px solid var(--theme-light-green);
+}
+
+.artist_detail_tabbing_row ul li { 
+    list-style-type: none;
+    font-size: 1.25rem;
+    font-weight: 300;
+    padding: min(max(10px, 1.042vw), 1.25rem) min(max(24px, 2.5vw), 3rem);
+}
+@media (max-width: 767px) {
+    .artist_detail_tabbing_row {
+        margin-top: 25px;
+        white-space: nowrap;
+        width: 100%;
+    }
+    .artist_detail_tabbing_row ul {
+        gap: 20px;
+        overflow-x: auto;
+        border-radius: 10px;
+
+    }
+    .artist_details_right_common_inner {
+        padding-left: 0px;
+        padding-top: 25px;
+    }
+}
+/**** About Me Tab ****/
+.artist_detail_right {
+    width: 100%;
+    max-width: min(max(598px, 62.188vw), 74.625rem);
+    display: none;
+}
+
+.artist_detail_right.active {
+    display: block;
+}
+
+.artist_detail_right .content__wrap p + p {
+    padding-top: min(max(15px, 1.563vw), 1.875rem);
+}
+
+.artist_detail_awards_col {
+    width: 100%;
+    border-radius: 0.521vw;
+    overflow: hidden;
+    background-color: #205F80;
+}
+
+.artist_detail_awards_img {
+    width: 100%;
+}
+
+.artist_detail_awards_img img {
+    width: 100%;
+}
+
+.artist_detail_awards_col .artist_details_awards_cnt {
+    width: 100%;
+    padding: min(max(14px, 1.354vw), 1.625rem) min(max(18px, 1.771vw), 2.125rem);
+    max-width: 90%;
+}
+@media (max-width: 1199px) {
+    .artist_detail_tabbing_row ul li {
+        font-size: 14px;
+        padding: 16px 8px;
+    }
+    .artist_detail_tabbing_row ul li.active {
+        border-width: 2px;
+    }
+}
+
+/* Background Color */
+.artist_details_awards_bg_top {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+        max-width: min(max(524px, 54.479vw), 65.375rem);
+        height: 100%;
+        z-index: -1;
+        border-radius: 100%;
+        background: #205F80;
+        filter: blur(250px);
+}
+
+
+/**** Gallery Tab ****/
+.gallery_nav {
+    width: 100%;
+    max-width: min(max(524px, 54.583vw), 65.5rem);
+    margin: auto;
+}
+
+.gallery_nav .big_img_gallery {
+    border-radius: 1.042vw;
+    overflow: hidden;
+}
+
+.gallery_nav .big_img_gallery img{
+    width: 100%;
+}
+
+.gallery_thumb {
+    position: relative;
+    width: 100%;
+}
+
+.gallery-thumb-slider {
+    position: relative;
+    border-radius: 1.042vw;
+    overflow: hidden;
+}
+.gallery-thumb-slider::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    height: 100%;
+    width: min(max(78px, 8.073vw), 9.6875rem);
+    z-index: 2;
+    background: linear-gradient(270deg,
+        rgba(4, 25, 43, 0) 0%,
+        rgba(4, 25, 43, 1) 100%
+    );
+}
+
+.gallery-thumb-slider::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    height: 100%;
+    width: min(max(78px, 8.073vw), 9.6875rem);
+    z-index: 1;
+    background: linear-gradient(90deg,
+        rgba(4, 25, 43, 0) 0%,
+        rgba(4, 25, 43, 1) 100%
+    );
+}
+
+.gallery_thumb_img {
+    border-radius: 1.042vw;
+    overflow: hidden;
+    position: relative;
+}
+
+.gallery_thumb_img img {
+    width: 100%;
+}
+
+.gallery-play-btn {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: min(max(14px, 1.458vw), 1.75rem);
+    height: min(max(14px, 1.458vw), 1.75rem);
+}
+
+.gallery-play-btn svg {
+    width: 100%;
+    height: 100%;
+}
+
+.gallery-thumb-slider {
+    position: relative;
+}
+
+.gallery-thumb-slider .swiper-slide-thumb-active .gallery_thumb_img {
+    border: 1px solid #fff;
+}
+
+.gallery_tabbing_navigation {
+    width: 100%;
+}
+
+.gallery-big-slider .video_slide iframe{
+    width: 100%;
+    height: 100%;
+    border-radius: 1.042vw;
+}
+
+.gallery_tabbing_navigation .prev-btn-thumb-gallery {
+    left: 0;
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    transform: translateY(-50%);
+}
+
+.gallery_tabbing_navigation .next-btn-thumb-gallery {
+    right: 0;
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    transform: translateY(-50%);
+}
+
+
+/**** Exhibition Tab ****/
+.exhibition_inner .artist_details_awards_list {
+    padding-left: 0;
+}
+
+.exhibition_inner .artist_details_awards_list .artist_details_awards_col .fs-24::before {
+    display: none;
+}
+
+.exhibition_inner .artist_details_awards_list .artist_details_awards_col {
+    width: fit-content;
+}
+
+.exhibition_slider .swiper-slide {
+    display: flex;
+    flex-direction: column;
+    gap: min(max(15px, 1.302vw), 1.5625rem);
+}
+
+.exhibition_slider .swiper-wrapper {
+    padding-bottom: min(max(25px, 49.997px), 3.125rem);
+}
+
+
+/**** Press Media Tab ****/
+/* Articles */
+.press_articles_inner .artist_detail_awards_col .btn-group {
+    font-style: italic;
+}
+
+.press_articles_slider .swiper-wrapper {
+    padding-bottom: min(max(25px, 49.997px), 3.125rem);
+}
+
+/* Reviews/Testimonials */
+.press_media_testimonials .artist_details_awards_cnt {
+    padding: 45px 65px;
+    max-width: 100%;
+}
+
+.press_media_testimonials .artist_details_awards_cnt .btn-group {
+    font-style: italic;
+}
+
+.press_testimonials_slider .swiper-wrapper {
+    padding-bottom: min(max(25px, 49.997px), 3.125rem);
+}
+
+/* Interviews */
+
+
+
+/**** Notable Work Tab ****/
+.notable_works_slider .swiper-wrapper {
+    padding-bottom: min(max(25px, 2.604vw), 3.125rem);
+}
+
+.notable_works_slider .swiper-slide {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.notable_wrok_inner .artist_details_awards_cnt {
+    max-width: 100%;
+}
+
+.notable_wrok_inner .artist_details_awards_cnt h5 {
+    font-style: italic;
+}
+
+/* pop up */
+.notable_popup_body {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: 300ms;
+}
+
+.notable_popup_body_show {
+    display: block;
+    -webkit-transition: 300ms;
+    -moz-transition: 300ms;
+    -o-transition: 300ms;
+    -ms-transition: 300ms;
+    transition: 300ms;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.notable_popup_back {
+    background: rgba(0, 0, 0, 0.8);
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+}
+
+.notable_popup_contain {
+    position: relative;
+    width: 100%;
+    max-width: min(max(700px, 72.917vw), 87.5rem);
+    padding: min(max(40px, 4.167vw), 5rem) min(max(75px, 7.813vw), 9.375rem);
+    border-radius: 1.042vw;
+}
+
+.notable_video_part_popup {
+    width: 100%;
+    max-width: min(max(550px, 57.292vw), 68.75rem);
+    height: min(max(288px, 30.042vw), 36rem);
+}
+
+.notable_video_part_popup iframe {
+    border-radius: 0.521vw;
+    -webkit-border-radius: 0.521vw;
+    -moz-border-radius: 0.521vw;
+    -ms-border-radius: 0.521vw;
+    -o-border-radius: 0.521vw;
+}
+
+.notable_video_popup_close {
+    background: var(--theme-black);
+    padding: min(max(10px, 0.729vw), 0.875rem);
+    position: absolute;
+    top: min(max(0.9375rem, 1.563vw), 1.875rem);
+    right: min(max(0.9375rem, 1.563vw), 1.875rem);
+    color: var(--theme-dark-grey);
+    cursor: pointer;
+    width: min(max(1.25rem, 2.188vw), 2.625rem);
+    height: min(max(1.25rem, 2.1875vw), 2.625rem);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    border-radius: 100%;
+}
+
+.notable_popup_body_show {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+/* Responsive */
+@media (max-width:1199px) {
+    .notable_video_popup_close {
+        padding: 10px;
+        width: 30px;
+        height: 30px;
+    }
+    .notable_video_part_popup {
+        max-width: 100%;
+    }
+
+    .notable_popup_contain {
+        max-width: 80%;
+    }
+}
+
+@media (max-width:991px) {
+    .notable_popup_contain {
+        max-width: 90%;
+    }
+    .notable_wrok_inner {
+        padding-top: 20px;
+    }
+    .notable_popup_contain {
+        padding: 50px;
+    }
+}
+@media (max-width: 767px) {
+    .notable_popup_contain {
+        max-width: 90%;
+    }
+    .notable_wrok_inner {
+        padding-top: 20px;
+    }
+    .notable_popup_contain {
+        padding: 60px 10px 10px;
+    }
+}
+/* === Artist Detail CSS End */
+
+
+/* === Artworks CSS Start === */
+.artist__artworks_section {
+    padding-bottom: min(max(111px, 11.563vw), 13.875rem);
+}
+
+.artist__artworks_section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 1px;
+    background: #fff;
+}
+
+.artist__artworks_section .section__header .heading {
+    margin-bottom: 0;
+}
+
+.artist__artworks_section .filter__result [class*="prev-btn-"] {
+    top: auto;
+    left: 46%;
+    bottom: -14%;
+}
+
+.artist__artworks_section .filter__result [class*="next-btn-"] {
+    top: auto;
+    right: 46%;
+    bottom: -14%;
+}
+
+.artist_detail_awards_row {
+    width: 100%;
+}
+
+.artist_detail_awards_slider .swiper-wrapper {
+    padding-bottom: min(max(25px, 2.604vw), 3.125rem);
+}
+
+.artist-awards-slider-navigation {
+    gap: min(max(10px, 0.781vw), 0.9375rem);
+}
+
+.artist_details_awards_list {
+    padding-left: min(max(10px, 1.042vw), 1.25rem);
+}
+
+.artist_details_awards_list .artist_details_awards_col {
+    width: calc(50% - 5px);
+}
+
+.artist_details_awards_list .artist_details_awards_col .fs-24 {
+    position: relative;
+}
+
+.artist_details_awards_list .artist_details_awards_col .fs-24::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    border-radius: 100%;
+    background: #fff;
+    left: -0.833vw;
+}
+/* === Artworks CSS End === */
+
+@media (max-width: 767px) {
+
+    .artist_details_awards_list {
+        padding-left: 15px;
+        flex-direction: column;
+        width: 100%;
+    }
+    .artist_details_awards_list .artist_details_awards_col {
+        width: 100%;
+    }
+    .artist_details_awards_list .artist_details_awards_col .fs-24::before {
+        left: -15px;
+    }
+    .artist_detail_awards_col {
+        border-radius: 16px;
+    }
+}
